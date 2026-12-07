@@ -1,13 +1,18 @@
 import "./globals.css";
 
-import { Inter } from "next/font/google";
+import { Bricolage_Grotesque, JetBrains_Mono } from "next/font/google";
 import { themeEffect } from "./theme-effect";
 import { Analytics } from "./analytics";
 import { Header } from "./header";
 import { Footer } from "./footer";
 import { doge } from "./doge";
 
-const inter = Inter({ subsets: ["latin"] });
+const display = Bricolage_Grotesque({
+  subsets: ["latin"],
+  variable: "--font-display",
+  adjustFontFallback: false,
+});
+const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono" });
 
 export const metadata = {
   title: "Federico Lombardozzi's blog",
@@ -40,7 +45,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${inter.className} antialiased`}
+      className={`${display.variable} ${mono.variable} font-sans antialiased`}
       suppressHydrationWarning={true}
     >
       <head>
@@ -51,13 +56,12 @@ export default function RootLayout({
         />
       </head>
 
-      <body className="dark:text-gray-100 max-w-2xl m-auto">
-        <main className="p-6 pt-3 md:pt-6 min-h-screen">
+      <body className="bg-paper text-ink">
+        <div className="mx-auto flex min-h-screen max-w-[1440px] flex-col px-5 md:px-10">
           <Header />
-          {children}
-        </main>
-
-        <Footer />
+          <main className="grow">{children}</main>
+          <Footer />
+        </div>
         <Analytics />
       </body>
     </html>

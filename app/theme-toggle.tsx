@@ -50,9 +50,10 @@ export function ThemeToggle() {
       {isHovering && (
         <span
           className={`
-            text-[9px]
-            text-gray-400
-            mr-[-5px]
+            text-[10px]
+            uppercase
+            tracking-widest
+            text-ink/50
 
             /* mobile */
             hidden
@@ -74,18 +75,7 @@ export function ThemeToggle() {
       */}
       <button
         aria-label="Toggle theme"
-        className={`inline-flex ${
-          isHovering && !isHoveringOverride
-            ? "bg-gray-200 dark:bg-[#313131]"
-            : ""
-        } active:bg-gray-300 transition-[background-color] dark:active:bg-[#242424] rounded-sm p-2 
-          bg-gray-200
-          dark:bg-[#313131]
-          theme-system:!bg-inherit
-          [&_.sun-icon]:hidden
-          dark:[&_.moon-icon]:hidden
-          dark:[&_.sun-icon]:inline
-        }`}
+        className="inline-flex p-2 -m-2 text-ink/60 hover:text-accent transition-colors [&_.sun-icon]:hidden dark:[&_.moon-icon]:hidden dark:[&_.sun-icon]:inline"
         onClick={ev => {
           ev.preventDefault();
           // prevent the hover state from rendering

@@ -4,16 +4,19 @@ import Link from "next/link";
 
 export function Logo() {
   const pathname = usePathname();
+  const name = (
+    <>
+      <span className="mr-2 inline-block h-2 w-2 rounded-full bg-accent" />
+      Federico Lombardozzi
+    </>
+  );
   return (
-    <span className="text-md md:text-lg whitespace-nowrap font-bold">
+    <span className="whitespace-nowrap text-sm font-semibold tracking-tight md:text-base">
       {pathname === "/" ? (
-        <span className="cursor-default pr-2">Federico Lombardozzi</span>
+        <span className="cursor-default">{name}</span>
       ) : (
-        <Link
-          href="/"
-          className="hover:bg-gray-200 dark:hover:bg-[#313131] active:bg-gray-300 dark:active:bg-[#242424] p-2 rounded-sm -ml-2 transition-[background-color]"
-        >
-          Federico Lombardozzi
+        <Link href="/" className="transition-colors hover:text-accent">
+          {name}
         </Link>
       )}
     </span>

@@ -22,6 +22,7 @@
     "react-wrap-balancer": "^0.2.4",
     "react-youtube": "^10.1.0",
     "swr": "^2.1.2",
+    "three": "0.160.0",
     "time-ago": "^0.2.1",
     "word-wrap": "^1.2.5"
   },
@@ -30,6 +31,7 @@
     "@types/node": "22.7.5",
     "@types/react": "^18.0.28",
     "@types/react-dom": "^18.0.11",
+    "@types/three": "0.160.0",
     "autoprefixer": "^10.4.14",
     "eslint": "^8.56.0",
     "eslint-config-next": "^14.0.4",

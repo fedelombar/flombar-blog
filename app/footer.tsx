@@ -1,20 +1,18 @@
-import { A } from "./(post)/components/a";
-
 export function Footer() {
+  const link =
+    "underline-offset-4 decoration-accent hover:underline hover:text-ink transition-colors";
   return (
-    <footer className="p-6 pt-3 pb-6 flex text-xs text-center mt-3 dark:text-gray-400 text-gray-500 font-mono">
-      <div className="grow text-left">
+    <footer className="mt-16 flex justify-between border-t border-ink/15 py-6 font-mono text-[11px] uppercase tracking-widest text-ink/50">
+      <div>
         Federico Lombardozzi (
-        <A target="_blank" href="https://x.com/lombarrr">
+        <a target="_blank" href="https://x.com/lombarrr" className={link}>
           @lombarrr
-        </A>
+        </a>
         )
       </div>
-      <div>
-        <A target="_blank" href="https://faneando.com">
-          Surprise
-        </A>
-      </div>
+      <a target="_blank" href="https://faneando.com" className={link}>
+        Surprise
+      </a>
     </footer>
   );
 }
