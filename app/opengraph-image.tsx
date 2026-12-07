@@ -41,7 +41,7 @@ export default async function MainOG() {
             Federico Lombardozzi
           </div>
           <div tw="grow" />
-          <div tw="text-[28px]">flombar.com</div>
+          <div tw="text-[28px]">lombar.io</div>
         </header>
 
         <main tw="flex mt-10 flex-col w-full" style={font("Roboto Mono 400")}>

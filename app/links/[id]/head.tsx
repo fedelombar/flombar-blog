@@ -17,7 +17,7 @@ export default function LinkHead({ params }: { params: { id: string } }) {
       <meta name="twitter:site" content="@lombarrr" />
       <meta
         property="og:image"
-        content={`https://flombar.com/og/${link.image}`}
+        content={`https://lombar.io/og/${link.image}`}
       />
     </>
   );

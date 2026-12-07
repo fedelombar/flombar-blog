@@ -50,7 +50,7 @@ export async function GET(_req: Request, { params: { id } }) {
             Federico Lombardozzi
           </div>
           <div tw="grow" />
-          <div tw="text-[28px]">flombar.com</div>
+          <div tw="text-[28px]">lombar.io</div>
         </header>
 
         <main tw="flex grow pb-3 flex-col items-center justify-center">
