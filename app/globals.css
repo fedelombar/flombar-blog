@@ -37,12 +37,12 @@
   transition: color 0.45s ease, -webkit-text-stroke-color 0.45s ease;
 }
 
-.hero-word[aria-pressed="true"] {
+.hero-word[data-active="true"] {
   color: rgb(var(--ink));
   -webkit-text-stroke-color: rgb(var(--ink));
 }
 
-.portrait canvas {
+.game canvas {
   display: block;
   width: 100%;
   height: 100%;
