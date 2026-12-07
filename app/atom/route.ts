@@ -8,10 +8,10 @@ export async function GET() {
   <feed xmlns="http://www.w3.org/2005/Atom">
     <title>Federico Lombardozzi</title>
     <subtitle>Essays</subtitle>
-    <link href="https://flombar.com/atom" rel="self"/>
-    <link href="https://flombar.com/"/>
+    <link href="https://lombar.io/atom" rel="self"/>
+    <link href="https://lombar.io/"/>
     <updated>${posts[0].date}</updated>
-    <id>https://flombar.com/</id>
+    <id>https://lombar.io/</id>
     <author>
       <name>Federico Lombardozzi</name>
       <email>flombar@proton.com</email>
@@ -23,7 +23,7 @@ export async function GET() {
         <entry>
           <id>${post.id}</id>
           <title>${post.title}</title>
-          <link href="https://flombar.com/${dateMatch[0]}/${post.id}"/>
+          <link href="https://lombar.io/${dateMatch[0]}/${post.id}"/>
           <updated>${post.date}</updated>
         </entry>`;
     }, "")}

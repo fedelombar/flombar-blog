@@ -17,7 +17,7 @@ export const metadata = {
     title: "Federico Lombardozzi's blog",
     description:
       "Federico Lombardozzi is a software engineer.",
-    url: "https://flombar.com",
+    url: "https://lombar.io",
     siteName: "Federico Lombardozzi blog",
   },
   twitter: {
@@ -25,7 +25,7 @@ export const metadata = {
     site: "@lombarrr",
     creator: "@lombarrr",
   },
-  metadataBase: new URL("https://flombar.com"),
+  metadataBase: new URL("https://lombar.io"),
 };
 
 export const viewport = {

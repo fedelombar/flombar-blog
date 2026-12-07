@@ -1,7 +1,7 @@
 {
   "name": "flombar-blog",
   "license": "MIT",
-  "description": "flombar.com (blog)",
+  "description": "lombar.io (blog)",
   "dependencies": {
     "@fontsource/inter": "^4.5.15",
     "@fontsource/roboto-mono": "^4.5.10",
@@ -18,7 +18,7 @@
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-intersection-observer": "^8.34.0",
-    "react-tweet": "^3.1.1",
+    "react-tweet": "^3.3.1",
     "react-wrap-balancer": "^0.2.4",
     "react-youtube": "^10.1.0",
     "swr": "^2.1.2",
