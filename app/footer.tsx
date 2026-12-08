@@ -10,11 +10,6 @@ export function Footer() {
         </A>
         )
       </div>
-      <div>
-        <A target="_blank" href="https://faneando.com">
-          Surprise
-        </A>
-      </div>
     </footer>
   );
 }

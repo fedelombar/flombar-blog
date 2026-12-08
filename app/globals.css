@@ -28,3 +28,180 @@
     }
   }
 }
+
+/* Decorative laptop on the About page (app/laptop.tsx) */
+.laptop-scene {
+  --metal-1: #ececee;
+  --metal-2: #d3d4d8;
+  --metal-edge: #b9bac0;
+  --key: #1d1d1f;
+  --turn: 0deg;
+  container-type: inline-size;
+  position: relative;
+  width: min(74%, 420px);
+  aspect-ratio: 1 / 1;
+  margin: 3.5rem auto 0;
+}
+
+.dark .laptop-scene {
+  --metal-1: #4a4a4e;
+  --metal-2: #343437;
+  --metal-edge: #232325;
+  --key: #151516;
+}
+
+.laptop {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  transform-origin: 50% 20%;
+  transform: perspective(330cqw) rotateY(var(--turn));
+  transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.laptop-lid {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  aspect-ratio: 16 / 10.4;
+  padding: 2.4cqw 2.4cqw 3.4cqw;
+  border-radius: 3.2cqw 3.2cqw 0.8cqw 0.8cqw;
+  background: linear-gradient(160deg, var(--metal-1), var(--metal-2));
+  box-shadow: inset 0 0 0 1px var(--metal-edge);
+  transform-style: preserve-3d;
+  transform-origin: 50% 100%;
+  transform: rotateX(-103deg);
+  transition: transform 1.5s cubic-bezier(0.3, 0.1, 0.15, 1);
+}
+
+.is-open .laptop-lid {
+  transform: rotateX(7deg);
+}
+
+.laptop-screen {
+  height: 100%;
+  border-radius: 1.6cqw;
+  background: #0c0c0d;
+  box-shadow: 0 0 0 0.9cqw #050505;
+  backface-visibility: hidden;
+  transform: translateZ(1px);
+  overflow: hidden;
+}
+
+.laptop-term {
+  padding: 3.4cqw 3.6cqw;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 3cqw;
+  line-height: 1.75;
+  color: #f2f2f2;
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.6s ease 1.1s;
+}
+
+.is-open .laptop-term {
+  opacity: 1;
+}
+
+.laptop-prompt {
+  color: #6b6b70;
+}
+
+.laptop-out {
+  color: #9a9aa0;
+}
+
+.laptop-caret {
+  display: inline-block;
+  width: 1.7cqw;
+  height: 3.4cqw;
+  margin-left: 0.3cqw;
+  vertical-align: -0.5cqw;
+  background: #f2f2f2;
+  animation: laptop-blink 1.1s steps(1) infinite;
+}
+
+.laptop-base {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  aspect-ratio: 16 / 10.6;
+  /* the hinge sits at the lid's bottom edge */
+  top: calc(100cqw * 10.4 / 16);
+  border-radius: 0.8cqw 0.8cqw 3.2cqw 3.2cqw;
+  background: linear-gradient(180deg, var(--metal-2), var(--metal-1));
+  box-shadow: inset 0 0 0 1px var(--metal-edge);
+  transform-style: preserve-3d;
+  transform-origin: 50% 0;
+  transform: rotateX(76deg);
+}
+
+.laptop-keys {
+  position: absolute;
+  inset: 7% 5% 40%;
+  border-radius: 1cqw;
+  background-color: var(--key);
+  background-image: linear-gradient(
+      90deg,
+      var(--metal-2) 0 0.8cqw,
+      transparent 0.8cqw
+    ),
+    linear-gradient(180deg, var(--metal-2) 0 0.8cqw, transparent 0.8cqw);
+  background-size: calc(100% / 14) 100%, 100% 20%;
+  box-shadow: 0 0 0 0.8cqw var(--metal-2);
+}
+
+.laptop-pad {
+  position: absolute;
+  left: 31%;
+  right: 31%;
+  top: 66%;
+  bottom: 6%;
+  border-radius: 1.4cqw;
+  box-shadow: inset 0 0 0 1px var(--metal-edge);
+  opacity: 0.8;
+}
+
+.laptop-lip {
+  position: absolute;
+  left: 3.2cqw;
+  right: 3.2cqw;
+  top: 100%;
+  height: 2cqw;
+  border-radius: 0 0 2cqw 2cqw;
+  background: var(--metal-edge);
+  transform-origin: 50% 0;
+  transform: rotateX(-90deg);
+}
+
+.laptop-shadow {
+  position: absolute;
+  left: -4%;
+  right: -4%;
+  bottom: 2%;
+  height: 12%;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(0 0 0 / 0.22), transparent);
+  filter: blur(6px);
+  z-index: -1;
+}
+
+.dark .laptop-shadow {
+  background: radial-gradient(closest-side, rgb(0 0 0 / 0.6), transparent);
+}
+
+.is-still .laptop-lid,
+.is-still .laptop-term {
+  transition: none;
+}
+
+.is-still .laptop-caret {
+  animation: none;
+}
+
+@keyframes laptop-blink {
+  50% {
+    opacity: 0;
+  }
+}

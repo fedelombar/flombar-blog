@@ -7,12 +7,12 @@ export function Header() {
     <header className="flex mb-5 md:mb-10 items-center">
       <Logo />
 
-      <nav className="font-mono text-xs grow justify-end items-center flex gap-1 md:gap-3">
+      <nav className="font-mono text-xs grow justify-end items-center flex gap-0 md:gap-3">
         <ThemeToggle />
 
         <Link
           href="/about"
-          className="inline-flex hover:bg-gray-200 dark:hover:bg-[#313131] active:bg-gray-300 dark:active:bg-[#242424] rounded-sm p-2 transition-[background-color]"
+          className="inline-flex hover:bg-gray-200 dark:hover:bg-[#313131] active:bg-gray-300 dark:active:bg-[#242424] rounded-md px-1.5 py-2 md:px-2 transition-[background-color]"
         >
           About
         </Link>
@@ -20,7 +20,7 @@ export function Header() {
         <a
           href="https://github.com/fedelombar"
           target="_blank"
-          className="inline-flex hover:bg-gray-200 dark:hover:bg-[#313131] active:bg-gray-300 dark:active:bg-[#242424] items-center p-2 rounded-sm transition-[background-color] whitespace-nowrap -mr-2"
+          className="inline-flex hover:bg-gray-200 dark:hover:bg-[#313131] active:bg-gray-300 dark:active:bg-[#242424] items-center px-1.5 py-2 md:px-2 rounded-md transition-[background-color] whitespace-nowrap -mr-2"
         >
           <GitHubIcon />
           <span className="hidden md:inline">&nbsp;Github</span>
@@ -29,7 +29,7 @@ export function Header() {
         <a
           href="https://x.com/lombarrr"
           target="_blank"
-          className="inline-flex hover:bg-gray-200 dark:hover:bg-[#313131] active:bg-gray-300 dark:active:bg-[#242424] items-center p-2 rounded-sm transition-[background-color] whitespace-nowrap -mr-2"
+          className="inline-flex hover:bg-gray-200 dark:hover:bg-[#313131] active:bg-gray-300 dark:active:bg-[#242424] items-center px-1.5 py-2 md:px-2 rounded-md transition-[background-color] whitespace-nowrap -mr-2"
         >
           <TweetIcon style={{ marginRight: 4 }} /> Follow{" "}
           <span className="hidden md:inline">&nbsp;me</span>

@@ -1,6 +1,6 @@
 import "./globals.css";
 
-import { Inter } from "next/font/google";
+import { Inter, JetBrains_Mono } from "next/font/google";
 import { themeEffect } from "./theme-effect";
 import { Analytics } from "./analytics";
 import { Header } from "./header";
@@ -8,6 +8,7 @@ import { Footer } from "./footer";
 import { doge } from "./doge";
 
 const inter = Inter({ subsets: ["latin"] });
+const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono" });
 
 export const metadata = {
   title: "Federico Lombardozzi's blog",
@@ -40,7 +41,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${inter.className} antialiased`}
+      className={`${inter.className} ${mono.variable} antialiased`}
       suppressHydrationWarning={true}
     >
       <head>
@@ -51,8 +52,8 @@ export default function RootLayout({
         />
       </head>
 
-      <body className="dark:text-gray-100 max-w-2xl m-auto">
-        <main className="p-6 pt-3 md:pt-6 min-h-screen">
+      <body className="dark:text-gray-100 max-w-2xl m-auto min-h-screen flex flex-col">
+        <main className="p-6 pt-3 md:pt-6 grow">
           <Header />
           {children}
         </main>
