@@ -29,7 +29,7 @@
   }
 }
 
-/* Decorative laptop on the home page (app/laptop.tsx) */
+/* Decorative laptop on the About page (app/laptop.tsx) */
 .laptop-scene {
   --metal-1: #ececee;
   --metal-2: #d3d4d8;
@@ -40,7 +40,7 @@
   position: relative;
   width: min(74%, 420px);
   aspect-ratio: 1 / 1;
-  margin: 4.5rem auto 0;
+  margin: 3.5rem auto 0;
 }
 
 .dark .laptop-scene {

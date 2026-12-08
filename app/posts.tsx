@@ -33,7 +33,7 @@ export function Posts({ posts: initialPosts }) {
   return (
     <Suspense fallback={null}>
       <main className="max-w-2xl font-mono m-auto mb-10 text-sm">
-        <header className="text-gray-400 dark:text-gray-500 flex items-center text-xs border-b border-gray-200/80 dark:border-white/10 mb-1">
+        <header className="text-gray-400 dark:text-gray-500 flex items-center text-xs">
           <button
             onClick={sortDate}
             className={`w-14 h-9 text-left transition-colors hover:text-gray-700 dark:hover:text-gray-300 ${
@@ -93,12 +93,7 @@ function List({ posts, sort }) {
           !sortedPosts[i - 1] || getYear(sortedPosts[i - 1].date) !== year;
 
         return (
-          <li
-            key={post.id}
-            className={`border-gray-200/80 dark:border-white/10 ${
-              firstOfYear && i > 0 ? "border-t" : ""
-            }`}
-          >
+          <li key={post.id}>
             <Link
               href={`/${new Date(post.date).getFullYear()}/${post.id}`}
               className="group flex items-center -mx-3 px-3 py-3 rounded-lg transition-[background-color] hover:bg-gray-100 dark:hover:bg-white/5 active:bg-gray-200 dark:active:bg-white/10"

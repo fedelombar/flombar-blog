@@ -6,16 +6,15 @@ type Line = { text: string; typed?: boolean };
 
 const SCRIPT: Line[] = [
   { text: "whoami", typed: true },
-  { text: "federico lombardozzi, swe (i guess)" },
-  { text: "cat now.txt", typed: true },
-  { text: "building with startups around the world" },
-  { text: "git push origin main", typed: true },
+  { text: "federico" },
+  { text: "./think && ./build && ./ship", typed: true },
+  { text: "thinking... building..." },
   { text: "✓ shipped" },
 ];
 
 const sleep = (ms: number) => new Promise(resolve => setTimeout(resolve, ms));
 
-// Decorative laptop under the post list: the lid opens when it scrolls into
+// Decorative laptop on the About page: the lid opens when it scrolls into
 // view, then a terminal types a short loop.
 export function Laptop() {
   const scene = useRef<HTMLDivElement>(null);
