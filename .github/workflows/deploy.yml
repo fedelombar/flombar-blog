@@ -1,0 +1,28 @@
+name: Deploy
+
+# Deploys main to production on Vercel with a token, so the repo does not need
+# to be connected to a Vercel account through the GitHub integration.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      VERCEL_ORG_ID: team_TBCkGZavk5YJopZIfWjyBlcz
+      VERCEL_PROJECT_ID: prj_k6eR3n4KH8J81QvfARWjoRKsJBuG
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Deploy to production
+        run: npx --yes vercel@63.1.2 deploy --prod --yes --token "$VERCEL_TOKEN"
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
