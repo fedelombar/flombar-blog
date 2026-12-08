@@ -38,7 +38,7 @@ module.exports = withMDX({
   headers() {
     return [
       {
-        source: "/images/flombar-3d4cecf.jpeg",
+        source: "/images/:path*",
         headers: [
           {
             key: "cache-control",
